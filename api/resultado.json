@@ -1,0 +1,24 @@
+{
+    "username": "888289697",
+    "password": "886863157",
+    "payUrl": "https://playtz.paneltop.online/#/checkout/pKDaw5l1RA/K4WrbyP3We",
+    "iptv_url": "http://ztech.blog/get.php?username=888289697&password=886863157&type=m3u_plus&output=ts",
+    "raw_response": {
+        "dns": "http://ztech.blog",
+        "username": "888289697",
+        "connections": 1,
+        "password": "886863157",
+        "package": "\u2705 TESTE  - EXCLUSIVO - 2 HORAS \u2705",
+        "createdAt": "2025-09-09 23:08:32",
+        "createdAtFormatted": "09/09/2025 23:08:32",
+        "expiresAt": "2025-09-10 01:08:31",
+        "expiresAtFormatted": "10/09/2025 01:08:31",
+        "payUrl": "https://playtz.paneltop.online/#/checkout/pKDaw5l1RA/K4WrbyP3We",
+        "reply": "\ud83d\udce6 *Plano:* \u2705 TESTE  - EXCLUSIVO - 2 HORAS \u2705\n\ud83d\udcb3 *Assinar/Renovar Plano:* https://playtz.paneltop.online/#/checkout/pKDaw5l1RA/K4WrbyP3We\n\ud83d\uddd3\ufe0f *Vencimento:* 10/09/2025 01:08:31\n\n\n\ud83c\udfaf Usu\u00e1rio: 888289697\n\ud83c\udfaf Senha: 886863157\n\ud83c\udfaf *Criado em:* 09/09/2025 23:08:32\n\ud83c\udfaf *Vencimento:* 10/09/2025 01:08:31",
+        "data": [
+            {
+                "message": "\ud83d\udce6 *Plano:* \u2705 TESTE  - EXCLUSIVO - 2 HORAS \u2705\n\ud83d\udcb3 *Assinar/Renovar Plano:* https://playtz.paneltop.online/#/checkout/pKDaw5l1RA/K4WrbyP3We\n\ud83d\uddd3\ufe0f *Vencimento:* 10/09/2025 01:08:31\n\n\n\ud83c\udfaf Usu\u00e1rio: 888289697\n\ud83c\udfaf Senha: 886863157\n\ud83c\udfaf *Criado em:* 09/09/2025 23:08:32\n\ud83c\udfaf *Vencimento:* 10/09/2025 01:08:31"
+            }
+        ]
+    }
+}

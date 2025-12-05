@@ -1,0 +1,1 @@
+{"mensagem":"\ud83d\udcec Ol\u00e1 Seja Bem Vindo  #Maxloja","cor":"#FBF8F8","bgcolor":"#060606F7","opacity":"0","fontSize":"15","efeito":"scroll"}

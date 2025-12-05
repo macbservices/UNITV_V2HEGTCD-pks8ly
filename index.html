@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MaxRebrands Aplicativos - Login</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    <style>
+        :root {
+            --primary-red: #FF0000;
+            --primary-dark-red: #990000;
+            --form-background: rgba(30,0,0,0.7);
+            --input-background: rgba(50,0,0,0.5);
+            --input-border: #660000;
+            --text-light: #FFFFFF;
+            --text-dark: #CCCCCC;
+        }
+        * { box-sizing: border-box; }
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0; padding: 0;
+            display: flex; justify-content: center; align-items: center;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #000 0%, #330000 50%, #000 100%);
+            color: var(--text-light);
+            position: relative;
+            overflow-x: hidden;
+        }
+        #particles-js {
+            position: absolute; width: 100%; height: 100%; top: 0; left: 0; z-index: 0;
+            background: transparent;
+        }
+        .login-container {
+            display: flex; flex-direction: column;
+            max-width: 900px;
+            padding: 20px;
+            position: relative;
+            z-index: 1;
+        }
+        .left-section {
+            text-align: center;
+            padding: 20px;
+        }
+        .left-section h1 {
+            font-size: 2rem;
+            color: var(--text-light);
+            margin-bottom: 20px;
+            text-shadow: 0 0 10px var(--primary-red);
+        }
+        .astronaut-img {
+            max-width: 100%; max-height: 200px;
+            filter: drop-shadow(0 0 10px var(--primary-red));
+        }
+        .right-section {
+            background: var(--form-background);
+            padding: 30px;
+            border-radius: 15px;
+            border: 1px solid var(--primary-red);
+            box-shadow: 0 10px 30px rgba(255,0,0,0.3);
+            margin-top: 20px;
+        }
+        .right-section h2 {
+            color: var(--primary-red);
+            font-size: 1.5rem;
+            margin-bottom: 25px;
+            text-transform: uppercase;
+            font-weight: 700;
+            text-shadow: 0 0 5px var(--primary-red);
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        .form-group label {
+            font-size: 0.9rem;
+            margin-bottom: 8px;
+            display: block;
+            color: var(--text-light);
+        }
+        .form-control {
+            width: 100%;
+            padding: 15px;
+            border-radius: 8px;
+            background: var(--input-background);
+            border: 1px solid var(--input-border);
+            color: var(--text-light);
+            font-size: 1rem;
+            outline: none;
+            transition: border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+        .form-control:focus {
+            border-color: var(--primary-red);
+            box-shadow: 0 0 10px var(--primary-red);
+        }
+        .btn-login {
+            width: 100%;
+            padding: 15px;
+            background: linear-gradient(45deg, var(--primary-dark-red), var(--primary-red));
+            border: none;
+            border-radius: 8px;
+            color: var(--text-light);
+            font-size: 1.1rem;
+            font-weight: 700;
+            cursor: pointer;
+            box-shadow: 0 5px 15px rgba(255,0,0,0.4);
+            transition: all 0.3s;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+        }
+        .btn-login:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(255,0,0,0.6);
+        }
+        .btn-download-app {
+            width: 100%;
+            padding: 12px;
+            margin-top: 15px;
+            background: transparent;
+            border: 1px solid var(--primary-red);
+            border-radius: 8px;
+            color: var(--primary-red);
+            text-decoration: none;
+            font-weight: 600;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 10px;
+            transition: all 0.3s;
+        }
+        .btn-download-app:hover {
+            background-color: rgba(255,0,0,0.1);
+            color: var(--text-light);
+        }
+    </style>
+</head>
+<body>
+    <div id="particles-js"></div>
+    <div class="login-container">
+        <div class="left-section">
+            <h1><i class="fas fa-rocket" style="color: var(--primary-red);"></i> Seja Bem Vindo a Unitv MAX</h1>
+            <img src="img/logo.png" alt="Gato Astronauta" class="astronaut-img">
+        </div>
+        <div class="right-section">
+            <h2><i class="fas fa-sign-in-alt"></i> LOGIN UNITV</h2>
+            <form onsubmit="alert('A funcionalidade de login está desabilitada. Por favor, entre em contato pelo WhatsApp para as credenciais.'); return false;">
+                <div class="form-group">
+                    <label for="username"><i class="fas fa-user"></i> Usuário</label>
+                    <input type="text" id="username" class="form-control" placeholder="Digite seu usuário" required autocomplete="off" />
+                </div>
+                <div class="form-group">
+                    <label for="password"><i class="fas fa-lock"></i> Senha</label>
+                    <input type="password" id="password" class="form-control" placeholder="Digite sua senha" required autocomplete="off" />
+                </div>
+                <button type="submit" class="btn-login"><i class="fas fa-sign-in-alt"></i> ENTRAR</button>
+            </form>
+            <a href="./meu/UniTV_signed.apk" download class="btn-download-app"><i class="fas fa-download"></i> BAIXAR APLICATIVO</a>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+    <script>
+        particlesJS('particles-js', {
+            particles: {
+                number: { value: 80, density: { enable: true, value_area: 800 } },
+                color: { value: "#ff0000" },
+                shape: { type: "circle" },
+                opacity: { value: 0.5, random: true },
+                size: { value: 3, random: true },
+                line_linked: { enable: true, distance: 150, color: "#ff0000", opacity: 0.4, width: 1 },
+                move: { enable: true, speed: 2, direction: "none", out_mode: "out" }
+            },
+            interactivity: {
+                detect_on: "window",
+                events: { onhover: { enable: true, mode: "grab" }, onclick: { enable: true, mode: "push" } },
+                modes: { grab: { distance: 140, line_linked: { opacity: 1 } }, push: { particles_nb: 4 } }
+            },
+            retina_detect: true
+        });
+    </script>
+</body>
+</html>
